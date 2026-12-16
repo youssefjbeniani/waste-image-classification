@@ -6,7 +6,7 @@ A small image-classification project for the LCE3_IoT3 AI and Machine Learning c
 
 | File | Description |
 | --- | --- |
-| AKREMI_JBENIANI_ABDEDDAIEM_TLICH_V2_Notebook.ipynb | Executed notebook with data exploration, feature extraction, model comparison, evaluation, and discussion. |
+|notebook.ipynb | Executed notebook with data exploration, feature extraction, model comparison, evaluation, and discussion. |
 | donnees.py | Reproduces the image selection and downloads or reads the required images. |
 | .gitignore | Excludes local caches, archives, environments, and data files from Git. |
 
