@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+images_cache/
+garbage-v12.zip
+*.csv
+*.zip
+.env
+.env.*
+!.gitignore
